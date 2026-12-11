@@ -51,7 +51,7 @@ def build(d, lang):
         css += '.intro p, li{text-align:left} ' + 'body{font-size:9.7pt;line-height:1.3} .entry{margin-bottom:5.5pt} h2{margin:9pt 0 4pt} .intro p{margin-bottom:4.5pt} li{margin-bottom:1pt}'
     o = [f'<!DOCTYPE html><html lang="{ "zh-Hant" if lang=="zh" else "en"}"><head><meta charset="utf-8"><style>{css}</style></head><body>']
     o.append(f'<header><h1>{d["name"]}</h1><p>{d["affil"]}</p>'
-             f'<p><a href="mailto:r14341044@ntu.edu.tw">{MAIL}r14341044@ntu.edu.tw</a><span class="sep">⋄</span>'
+             f'<p><a href="mailto:kane1205andrew0829@gmail.com">{MAIL}kane1205andrew0829@gmail.com</a><span class="sep">⋄</span>'
              f'<a href="https://kane-yc-chen.github.io">{GLOBE}kane-yc-chen.github.io</a></p></header>')
     for sec in d['sections']:
         o.append(f'<h2>{sec["h"]}</h2>')
