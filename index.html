@@ -70,7 +70,7 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:104px}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
@@ -79,13 +79,8 @@ body.en .zh{display:none!important}
 body:not(.en) .en{display:none!important}
 .wrap{max-width:1120px;margin:0 auto;padding:0 32px}
 
-/* ---------- course notice ---------- */
-.notice{background:color-mix(in srgb,var(--a2) 14%,var(--bg));border-bottom:1px solid var(--rule);color:var(--ink);font-size:13px;line-height:1.6}
-.notice .wrap{padding-top:8px;padding-bottom:8px;display:flex;gap:10px;align-items:baseline}
-.notice b{font-weight:700;color:var(--a2);white-space:nowrap}
 /* ---------- nav ---------- */
 .topbar{position:sticky;top:0;z-index:20}
-.notice .short{display:none}
 .nav{position:relative;background:color-mix(in srgb,var(--navy) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
 .nav .wrap{display:flex;align-items:center;gap:28px;height:56px}
 .nav .mark{color:#fff;text-decoration:none;font-family:var(--f-serif);font-weight:700;letter-spacing:.1em;white-space:nowrap}
@@ -245,10 +240,6 @@ footer small{display:block;margin-top:18px;color:rgba(255,255,255,.5);font-size:
   .head p{display:none}
 }
 @media (max-width:760px){
-  .notice .long{display:none}
-  .notice .short{display:inline}
-  .notice{font-size:12.5px}
-  html{scroll-padding-top:112px}
   .wrap{padding:0 20px}
   .nav nav{display:none}
   .nav .wrap{justify-content:space-between}
@@ -273,14 +264,6 @@ footer small{display:block;margin-top:18px;color:rgba(255,255,255,.5);font-size:
 <body>
 
 <div class="topbar">
-<div class="notice" role="note">
-  <div class="wrap">
-    <b><span class="zh">使用說明</span><span class="en">Notice</span></b>
-    <span class="long"><span class="zh">本網站目前僅供國立臺灣大學國家發展研究所 115-1「東亞比較立法政治專題」（Comparative Legislative Politics in East Asia）課程參考使用。</span><span class="en">This website is currently provided for reference only in the course Comparative Legislative Politics in East Asia (Fall 2026), Graduate Institute of National Development, National Taiwan University.</span></span>
-    <span class="short"><span class="zh">僅供臺大國發所 115-1「東亞比較立法政治專題」課程參考使用</span><span class="en">For reference only: Comparative Legislative Politics in East Asia (Fall 2026), NTU</span></span>
-  </div>
-</div>
-
 <header class="nav">
   <div class="wrap">
     <a class="mark" href="#top">陳佑丞</a>
@@ -560,12 +543,12 @@ footer small{display:block;margin-top:18px;color:rgba(255,255,255,.5);font-size:
         <a class="card cvcard" href="cv/CV_YuChengChen_en.pdf" rel="noopener" style="text-decoration:none;color:inherit;display:block">
           <h3>English · PDF</h3>
           <b style="font-family:var(--f-latin);font-size:1.3rem;font-weight:600">Curriculum Vitae</b>
-          <p style="margin:6px 0 0;color:var(--muted);font-size:14px"><span class="zh">英文版・2026年11月13日更新</span><span class="en">Updated November 13, 2026</span></p>
+          <p style="margin:6px 0 0;color:var(--muted);font-size:14px"><span class="zh">英文版・2026年12月11日更新</span><span class="en">Updated December 11, 2026</span></p>
         </a>
         <a class="card cvcard" href="cv/CV_YuChengChen_zh.pdf" rel="noopener" style="text-decoration:none;color:inherit;display:block">
           <h3>中文 · PDF</h3>
           <b style="font-family:var(--f-serif);font-size:1.3rem">中文履歷</b>
-          <p style="margin:6px 0 0;color:var(--muted);font-size:14px"><span class="zh">中文版・2026年11月13日更新</span><span class="en">Chinese version · Updated November 13, 2026</span></p>
+          <p style="margin:6px 0 0;color:var(--muted);font-size:14px"><span class="zh">中文版・2026年12月11日更新</span><span class="en">Chinese version · Updated December 11, 2026</span></p>
         </a>
       </div>
     </div>
@@ -577,7 +560,7 @@ footer small{display:block;margin-top:18px;color:rgba(255,255,255,.5);font-size:
     <div>
       <p class="big">陳佑丞</p>
       <div>Yu-Cheng (Kane) Chen · <span class="zh">國立臺灣大學國家發展研究所</span><span class="en">Graduate Institute of National Development, NTU</span></div>
-      <small>© 2026 · <span class="zh">最後更新：2026年11月13日・目前僅供臺大國發所 115-1「東亞比較立法政治專題」課程參考使用</span><span class="en">Last updated November 13, 2026 · Currently for reference only in Comparative Legislative Politics in East Asia (Fall 2026), NTU</span></small>
+      <small>© 2026 · <span class="zh">最後更新：2026年12月11日</span><span class="en">Last updated December 11, 2026</span></small>
     </div>
     <div class="links">
       <a href="mailto:r14341044@ntu.edu.tw">r14341044@ntu.edu.tw</a>

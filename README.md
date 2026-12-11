@@ -1,6 +1,6 @@
 # kane-yc-chen.github.io
 
-陳佑丞 Yu-Cheng (Kane) Chen 的個人學術網站（目前僅供臺大國發所 115-1「東亞比較立法政治專題」課程參考使用）。
+陳佑丞 Yu-Cheng (Kane) Chen 的個人學術網站。
 
 - 網站：`index.html`（中英雙語，單一檔案）
 - CV：`cv/CV_YuChengChen_en.pdf`、`cv/CV_YuChengChen_zh.pdf`

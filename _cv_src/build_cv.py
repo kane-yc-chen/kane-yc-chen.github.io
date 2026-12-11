@@ -203,10 +203,10 @@ ZH = dict(name='陳佑丞',
  ]),
 ])
 
-HEAD_EN = '<div style="width:100%;text-align:right;padding-right:17mm;font-family:\'Latin Modern Roman\';font-size:7.5pt;color:#555;font-style:italic;">For reference only &middot; Comparative Legislative Politics in East Asia (Fall 2026), Graduate Institute of National Development, National Taiwan University</div>'
-HEAD_ZH = '<div style="width:100%;text-align:right;padding-right:17mm;font-family:\'Noto Serif CJK TC\';font-size:7.5pt;color:#555;">僅供參考｜國立臺灣大學國家發展研究所 115-1「東亞比較立法政治專題」課程使用</div>'
-FOOT_EN = '<div style="width:100%;text-align:center;font-family:\'Latin Modern Roman\';font-size:7.5pt;color:#555;line-height:1.35;">For reference only in the course <i>Comparative Legislative Politics in East Asia</i> (Fall 2026), Graduate Institute of National Development, National Taiwan University.<br><span style="font-size:9pt;color:#000">Last updated: November 13, 2026 &middot; Page <span class="pageNumber"></span>/<span class="totalPages"></span></span></div>'
-FOOT_ZH = '<div style="width:100%;text-align:center;font-family:\'Noto Serif CJK TC\';font-size:7.5pt;color:#555;line-height:1.4;">本履歷目前僅供國立臺灣大學國家發展研究所 115-1「東亞比較立法政治專題」（Comparative Legislative Politics in East Asia）課程參考使用。<br><span style="font-size:9pt;color:#000">最後更新：2026年11月13日・第 <span class="pageNumber"></span> 頁，共 <span class="totalPages"></span> 頁</span></div>'
+HEAD_EN = '<div></div>'
+HEAD_ZH = '<div></div>'
+FOOT_EN = '<div style="width:100%;text-align:center;font-family:\'Latin Modern Roman\';font-size:7.5pt;color:#555;line-height:1.35;"><span style="font-size:9pt;color:#000">Last updated: December 11, 2026 &middot; Page <span class="pageNumber"></span>/<span class="totalPages"></span></span></div>'
+FOOT_ZH = '<div style="width:100%;text-align:center;font-family:\'Noto Serif CJK TC\';font-size:7.5pt;color:#555;line-height:1.4;"><span style="font-size:9pt;color:#000">最後更新：2026年12月11日・第 <span class="pageNumber"></span> 頁，共 <span class="totalPages"></span> 頁</span></div>'
 
 out = sys.argv[1]
 with sync_playwright() as p:
@@ -217,5 +217,5 @@ with sync_playwright() as p:
         pg = b.new_page()
         pg.goto(f'file:///tmp/cv/{lang}.html'); pg.wait_for_timeout(500)
         pg.pdf(path=f'{out}/{fn}', format='A4', display_header_footer=True, header_template=head, footer_template=foot,
-               margin=dict(top='15mm',bottom='19mm',left='17mm',right='17mm'), print_background=True)
+               margin=dict(top='13mm',bottom='16mm',left='17mm',right='17mm'), print_background=True)
     b.close()
