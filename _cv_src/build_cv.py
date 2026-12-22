@@ -107,7 +107,7 @@ EN = dict(name='Yu-Cheng (Kane) Chen',
   dict(h='Conference Presentations', kind='research', groups=[
   dict(h='', items=[
    dict(t='“Who Talks about ‘Loss and Damage’ in Parliament? Questions and Answers on International Climate Finance Commitments in the Japanese and South Korean Legislatures.”',
-        s='Accepted poster (G2_54, Democratic Governance and Public Trust), 22nd TASPAA Annual Conference and International Academic Symposium, 2027.')])]),
+        s='Accepted poster (G2_54, Democratic Governance and Public Trust), 22nd TASPAA Annual Conference and International Academic Symposium, National Taipei University, New Taipei City, May 14–15, 2027.')])]),
  dict(h='Research Experience', kind='entries', items=[
   dict(org='National Taiwan University', right='Taipei, Taiwan', roles=[dict(t='Graduate Research Assistant to Prof. Tze-Luen Lin (Dept. of Political Science)', d='Jan 2026 – Present', b=[
    'NSTC project, <i>Energy Security, Key Energy Resource Risks, and Regional Cooperation Strategies under Geopolitics</i>.',
@@ -166,7 +166,7 @@ ZH = dict(name='陳佑丞',
   dict(h='研討會發表', kind='research', groups=[
   dict(h='', items=[
    dict(t='〈誰在國會談「損失與損害」？日韓國會對國際氣候資金承諾的質詢與答詢〉',
-        s='第 22 屆（2027）TASPAA 年會暨國際學術研討會，海報發表（已接受）；海報編號 G2_54，議題：民主治理與公共信任。')])]),
+        s='第 22 屆 TASPAA 年會暨國際學術研討會，國立臺北大學三峽校區，2027年5月14–15日。海報發表（已接受）；海報編號 G2_54，議題：民主治理與公共信任。')])]),
  dict(h='研究經歷', kind='entries', items=[
   dict(org='國立臺灣大學', right='臺北', roles=[dict(t='碩士生兼任研究助理｜林子倫 教授（政治學系）', d='2026.01 – 迄今', b=[
    '國科會計畫「地緣政治下的能源安全、關鍵能資源風險及區域合作策略之研析」。',
