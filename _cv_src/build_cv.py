@@ -18,7 +18,7 @@ header svg { vertical-align:-1px; margin-right:3pt; }
 h2 { break-after: avoid; font-size: 10.8pt; font-weight:700; margin: 11pt 0 5pt; padding-bottom:1.5pt; border-bottom: .8pt solid #000; %(h2extra)s }
 .in { padding-left: 18pt; }
 .intro p { margin: 0 0 6pt; text-align: justify; }
-.entry { margin: 0 0 7pt; break-inside: avoid; }
+.entry { margin: 0 0 7pt; } li { break-inside: avoid; } .row { break-after: avoid; }
 .row { display:flex; justify-content:space-between; gap:12pt; }
 .row b { font-weight:700; }
 .row i, .it { font-style: italic; %(itextra)s }
@@ -32,7 +32,7 @@ h3 { font-size: 10.8pt; font-weight:700; margin: 8pt 0 4pt; }
 table { border-collapse: collapse; width:100%%; break-inside: avoid; }
 td { vertical-align: top; padding: 1.5pt 0; }
 td.k { white-space:nowrap; width: %(kw)s; font-weight:700; padding-right: 10pt; }
-.fac td.k{width:160pt!important} .fac{font-size:9.6pt;break-inside:avoid} .refs { break-inside:avoid; display:grid; grid-template-columns: repeat(3,1fr); gap: 10pt; font-size: 9.4pt; line-height:1.3; }
+.fac td.k{width:150pt!important} .fac{font-size:9.6pt;break-inside:avoid} .refs { break-inside:avoid; display:grid; grid-template-columns: repeat(3,1fr); gap: 10pt; font-size: 9.4pt; line-height:1.3; }
 .refs b { font-size: 10.4pt; }
 """
 
@@ -77,7 +77,7 @@ def build(d, lang):
         elif kind=='research':
             o.append('<div class="in">')
             for g in sec['groups']:
-                o.append(f'<h3>{g["h"]}</h3><ul>')
+                o.append((f'<h3>{g["h"]}</h3>' if g["h"] else '')+'<ul>')
                 for p in g['items']:
                     o.append(f'<li class="paper"><b>{p["t"]}</b><small>{p["s"]}</small></li>')
                 o.append('</ul>')
@@ -104,7 +104,11 @@ EN = dict(name='Yu-Cheng (Kane) Chen',
   dict(org='Jinan University, Guangzhou, China', right='Aug 2024 – Jan 2025', sub='Exchange Student, International Politics'),
   dict(org='University of Taipei', right='Sep 2021 – Jun 2025', sub='Bachelor of Arts in Social and Public Affairs; GPA by semester: 4.00–4.18 (out of 4.30)'),
  ]),
-  dict(h='Research Experience', kind='entries', items=[
+  dict(h='Conference Presentations', kind='research', groups=[
+  dict(h='', items=[
+   dict(t='“Who Talks about ‘Loss and Damage’ in Parliament? Questions and Answers on International Climate Finance Commitments in the Japanese and South Korean Legislatures.”',
+        s='Accepted poster (G2_54, Democratic Governance and Public Trust), 2027 TASPAA Annual Conference and International Academic Symposium.')])]),
+ dict(h='Research Experience', kind='entries', items=[
   dict(org='National Taiwan University', right='Taipei, Taiwan', roles=[dict(t='Graduate Research Assistant to Prof. Tze-Luen Lin (Dept. of Political Science)', d='Jan 2026 – Present', b=[
    'NSTC project, <i>Energy Security, Key Energy Resource Risks, and Regional Cooperation Strategies under Geopolitics</i>.',
    'Joint study by National Taiwan University Hospital and National Taiwan University, <i>Exploring Parental Decision-Making and Ethical Issues in Prenatal and Neonatal Genetic Testing in the Next-Generation Sequencing Era</i> (from Feb 2026).'])]),
@@ -128,8 +132,8 @@ EN = dict(name='Yu-Cheng (Kane) Chen',
    'Internship project: the evolution of hillside development and building-control zones in Taipei, and how hillside housing relates to urban renewal and the reconstruction of old, structurally unsafe buildings.'])]),
  ]),
  dict(h='Service', kind='table', rows=[
-  ('2022 – 2024','Student Representative, University and College Affairs Meetings, University of Taipei'),
-  ('2022 – 2024','President (16th and 17th terms), Social and Public Affairs Student Association; Student Representative, Department Affairs Meeting'),
+  ('2022 – 2024','Student Representative, University, College and Department Affairs Meetings, University of Taipei'),
+  ('2022 – 2024','President (16th and 17th terms), Social and Public Affairs Student Association'),
   ('2022 – 2023','Member, Student Appeals Review Committee, University of Taipei'),
   ('2022','Director of Cultural Affairs (9th term), University of Taipei Student Association'),
   ('2022','Chair (8th term), Election and Recall Affairs Committee, Student Association'),
@@ -159,7 +163,11 @@ ZH = dict(name='陳佑丞',
   dict(org='暨南大學（中國廣州）　國際政治　交換學生', right='2024.08 – 2025.01'),
   dict(org='臺北市立大學　社會暨公共事務學系　學士', right='2021.09 – 2025.06', sub='學期 GPA 4.00–4.18／4.3'),
  ]),
-  dict(h='研究經歷', kind='entries', items=[
+  dict(h='研討會發表', kind='research', groups=[
+  dict(h='', items=[
+   dict(t='〈誰在國會談「損失與損害」？日韓國會對國際氣候資金承諾的質詢與答詢〉',
+        s='2027 TASPAA 年會暨國際學術研討會，海報發表（已接受）；海報編號 G2_54，議題：民主治理與公共信任。')])]),
+ dict(h='研究經歷', kind='entries', items=[
   dict(org='國立臺灣大學', right='臺北', roles=[dict(t='碩士生兼任研究助理｜林子倫 教授（政治學系）', d='2026.01 – 迄今', b=[
    '國科會計畫「地緣政治下的能源安全、關鍵能資源風險及區域合作策略之研析」。',
    '臺大醫院與臺灣大學合作計畫「探索次世代定序時代產前和新生兒基因檢測的父母決策和倫理問題」（2026.02 起）。'])]),
@@ -205,8 +213,8 @@ ZH = dict(name='陳佑丞',
 
 HEAD_EN = '<div></div>'
 HEAD_ZH = '<div></div>'
-FOOT_EN = '<div style="width:100%;text-align:center;font-family:\'Latin Modern Roman\';font-size:7.5pt;color:#555;line-height:1.35;"><span style="font-size:9pt;color:#000">Last updated: December 11, 2026 &middot; Page <span class="pageNumber"></span>/<span class="totalPages"></span></span></div>'
-FOOT_ZH = '<div style="width:100%;text-align:center;font-family:\'Noto Serif CJK TC\';font-size:7.5pt;color:#555;line-height:1.4;"><span style="font-size:9pt;color:#000">最後更新：2026年12月11日・第 <span class="pageNumber"></span> 頁，共 <span class="totalPages"></span> 頁</span></div>'
+FOOT_EN = '<div style="width:100%;text-align:center;font-family:\'Latin Modern Roman\';font-size:7.5pt;color:#555;line-height:1.35;"><span style="font-size:9pt;color:#000">Last updated: December 23, 2026 &middot; Page <span class="pageNumber"></span>/<span class="totalPages"></span></span></div>'
+FOOT_ZH = '<div style="width:100%;text-align:center;font-family:\'Noto Serif CJK TC\';font-size:7.5pt;color:#555;line-height:1.4;"><span style="font-size:9pt;color:#000">最後更新：2026年12月23日・第 <span class="pageNumber"></span> 頁，共 <span class="totalPages"></span> 頁</span></div>'
 
 out = sys.argv[1]
 with sync_playwright() as p:
@@ -217,5 +225,5 @@ with sync_playwright() as p:
         pg = b.new_page()
         pg.goto(f'file:///tmp/cv/{lang}.html'); pg.wait_for_timeout(500)
         pg.pdf(path=f'{out}/{fn}', format='A4', display_header_footer=True, header_template=head, footer_template=foot,
-               margin=dict(top='13mm',bottom='16mm',left='17mm',right='17mm'), print_background=True)
+               margin=dict(top='11mm',bottom='13mm',left='17mm',right='17mm'), print_background=True)
     b.close()
